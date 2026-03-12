@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <style>
+        table { width: 50%; border: 1px solid black; margin: 20px auto; }
+        th, td { border: 1px solid gray; padding: 10px; text-align: center; }
+        th { background-color: #eee; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center;">قائمة المستخدمين</h2>
+    <table>
+        <tr>
+            <th>الرقم</th>
+            <th>الاسم</th>
+        </tr>
+    {% for user in users %}
+<tr>
+    <td>{{ user.id }}</td>
+    <td>{{ user.username }}</td> </tr>
+{% endfor %}
+    </table>
+</body>
+</html>
